@@ -1,0 +1,22 @@
+# Build outputs
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+*.user
+*.suo
+
+# IDE
+.vs/
+.vscode/
+
+# Runtime diagnostic exports & local backups
+*.md.bak
+*.log
+dp_link_diagnostic_report*.md
+*diag*test*.md
+report*.md
+config.json
+vbios_snapshots/
+edid_backups/
